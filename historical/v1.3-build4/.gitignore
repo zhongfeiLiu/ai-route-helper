@@ -1,0 +1,12 @@
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+*.log
+*.dmg
+*.app/
+work/ai-route-helper/AIHelper
+work/ai-route-helper/*live*.json
+work/ai-route-helper/latest-backup.txt
+work/ai-route-helper/backend/snapshot-*.json
+work/ai-route-helper/backend/noop-test.json

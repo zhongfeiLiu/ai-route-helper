@@ -1,5 +1,7 @@
 # AI线路助手
 
+> This historical source branch adds the local **1.3 (build 4)** snapshot under [`historical/v1.3-build4/`](historical/v1.3-build4/README.md). The current release remains v1.7.4 on `main`; this archive is not a new release.
+
 配合 **Surge** 或 **Clash Verge Rev** 使用的 macOS 小工具：
 
 - **线路评测**：读取你客户端里已加载的节点，逐个检测 ChatGPT / Codex / OpenAI API 连通性、ProxyCheck IP 风险分、延迟和短测速，按「GPT 分高 → IP 风险低 → 速度快 → 延迟低」排序，一键选用。评测只读，不会替你切换线路。
